@@ -6,7 +6,7 @@
 **Status:** Prelaunch, December 2026  
 **Official release:** Not yet authorized. Do not publish ads as "available now."
 
-This folder catalogs the approved campaign creative, previews, and production source references. **Video files are hosted in Runway at present; this GitHub document links to the assets but does not contain the MP4 binaries.** Obtain final downloads from Runway and add them using Git LFS or a GitHub Release once approved. Do not mistake draft previews for publish-ready editions.
+This folder catalogs the campaign creative, previews, and production source references. **Video files are currently hosted in Runway; this GitHub document links to the assets but does not contain the MP4 binaries.** The three final editions of **The Choice** are creatively approved, but remain **private / not publicly released**. Download and archive final MP4 files separately.
 
 ## Approved visual identity
 
@@ -23,12 +23,30 @@ This folder catalogs the approved campaign creative, previews, and production so
 | Creative | Duration | Status (Dec 28, 2026) | Source |
 |---|---:|---|---|
 | **The Awakening** — cinematic teaser | 30s | Draft footage created; completion paused pending review of excess costs | [Runway production](https://app.runwayml.com/video-tools/teams/kacassell/ads) |
-| **The Choice** — story trailer | 60s | Narrated low-resolution 9:16 draft ready; final renders not authorized | [Watch draft in Runway](https://app.runwayml.com/video-tools/teams/kacassell/ads/assets/3f93db6f-265c-46c5-9794-ab7f21a30811) |
+| **The Choice** — story trailer | 60s | **ALL THREE FINAL FORMATS CREATIVELY APPROVED BY AUTHOR**; private, not publicly released | See links below |
 | **Why I Wrote The Fifth Remnant** — author introduction | 60s | Preview A (piano and strings) approved; motion/final versions not produced | [Watch approved Preview A](https://app.runwayml.com/video-tools/teams/kacassell/ads/assets/dd9b912a-7b08-4fb9-9f28-c5e441588b5d) |
 | Author-introduction alternate music | 60s | Unselected preview B | [Watch alternate](https://app.runwayml.com/video-tools/teams/kacassell/ads/assets/ff70fba9-0b6b-4a1b-bee1-a249ea51c80f) |
 
 **Formats requested for every finished piece:** vertical 9:16, feed 4:5, and widescreen 16:9.  
 **Audio:** narrator, music, and sound design. Author introduction is explicitly a narrator reading the author's first-person message, **not a recording of his actual voice or likeness**.
+
+## The Choice — final author approvals (December 28, 2026)
+
+The author explicitly reviewed and **approved each of the three completed final videos**. This is creative approval, **not authorization to publish, post, or distribute publicly**.
+
+| Format | Resolution | Status | Private Runway asset |
+|---|---|---|---|
+| Vertical 9:16 | 1080 × 1920 | APPROVED | [The Choice — 9:16](https://app.runwayml.com/video-tools/teams/kacassell/ads/assets/9fd38cd1-6ba9-4c77-bd5e-ff62fb9f1aca) |
+| Feed 4:5 | 1080 × 1350 | APPROVED | [The Choice — 4:5](https://app.runwayml.com/video-tools/teams/kacassell/ads/assets/d67f36c4-8a04-4b9c-94b1-ef318185f881) |
+| Widescreen 16:9 | 1920 × 1080 | APPROVED | [The Choice — 16:9](https://app.runwayml.com/video-tools/teams/kacassell/ads/assets/38594e26-28d1-4a43-9625-af9f68096447) |
+
+Audio for each: narration, score, Foley, and burned-in captions; approved book cover preserved on the end card.
+
+Quality caveat preserved for records: the *Four Witnesses* segment at 00:24–00:32 in 9:16 and 4:5 derives from resized 480p draft after native 1080p render was declined; 16:9 has native 1080p. Author approved all three versions with this limitation.
+
+Runway reported approximately 7,312 credits for the initial completed production in its final summary; account balance can also change from other Runway work, so do not treat this as an audited invoice.
+
+**PUBLICATION HOLD:** Do not publish or release these videos until explicit author approval of launch timing.
 
 ## What remains to archive as files
 
@@ -37,7 +55,8 @@ This folder catalogs the approved campaign creative, previews, and production so
 - [ ] Download audio masters and caption SRTs if provided.
 - [ ] Use Git LFS for large MP4s; do not commit signed temporary CDN URLs as permanent archive assets.
 - [ ] Save final approved narration transcripts and platform-specific captions.
-- [ ] Record final render cost and approval date before marking a video RELEASE-READY.
+- [x] Record final video creative approval and production-reported cost (December 28, 2026).
+- [ ] Verify final launch/public distribution authorization before marking a video RELEASE-READY.
 
 ## Editorial protection
 
