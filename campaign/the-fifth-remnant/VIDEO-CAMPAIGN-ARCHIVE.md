@@ -55,6 +55,20 @@ Runway reported approximately 7,312 credits for the initial completed production
 
 These are publicly viewable assets, not proofs of uploads to YouTube, Instagram, TikTok, Facebook, LinkedIn, or the Perhaps Today website. Do not mistake enabling public links for posting on a channel.
 
+## December 28, 2026 — Verified native social posts
+
+The author explicitly authorized the five destination accounts and all publishing settings. The following platform posts were submitted from HeyGen using approved Runway files:
+
+| Platform | Account | Format | Verification | URL |
+|---|---|---|---|---|
+| YouTube | Perhaps TodayTV | 16:9 | **Published (succeeded)** | [YouTube official trailer](https://www.youtube.com/watch?v=Cgefb_fPmkE) |
+| TikTok | Perhaps Today! @karlcassell6 | 9:16 | **Published (succeeded)** | [TikTok official trailer](https://www.tiktok.com/@karlcassell6/video/7724445172548898079) |
+| LinkedIn | Karl Cassell personal profile | 16:9 | **Published (succeeded)** | [LinkedIn official trailer](https://www.linkedin.com/feed/update/urn:li:ugcPost:7543403837697601536/) |
+| Instagram | Karl Ambullai Cassell | 9:16 Reel shared to feed | Uploading at last check | Await verification |
+| Facebook | Perhaps Today Inc. Page | 4:5 | Uploading at last check | Await verification |
+
+Public Runway share links remain available. Posted videos use **COMING SOON**; paperback and Kindle editions have **not** been published.
+
 ## What remains to archive as files
 
 - [ ] Download the approved official book cover as a file in `campaign/cover/`.
