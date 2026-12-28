@@ -4,9 +4,9 @@
 **Title:** The Fifth Remnant  
 **Author:** Karl A. Cassell  
 **Status:** Prelaunch, December 2026  
-**Official release:** Not yet authorized. Do not publish ads as "available now."
+**Trailer promotional release:** Author authorized public release on December 28, 2026. **Book publication:** NOT YET RELEASED; keep the KDP editions in draft until paperback proof is approved. Never say "available now" about the book.
 
-This folder catalogs the campaign creative, previews, and production source references. **Video files are currently hosted in Runway; this GitHub document links to the assets but does not contain the MP4 binaries.** The three final editions of **The Choice** are creatively approved, but remain **private / not publicly released**. Download and archive final MP4 files separately.
+This folder catalogs the campaign creative, previews, and production source references. **Video files are currently hosted in Runway; this GitHub document links to the assets but does not contain the MP4 binaries.** The three final editions of **The Choice** are creatively approved and their Runway share links were made **public on December 28, 2026**. Distribution to social media and the Perhaps Today website is a separate pending step. Download and archive final MP4 files separately.
 
 ## Approved visual identity
 
@@ -23,7 +23,7 @@ This folder catalogs the campaign creative, previews, and production source refe
 | Creative | Duration | Status (Dec 28, 2026) | Source |
 |---|---:|---|---|
 | **The Awakening** — cinematic teaser | 30s | Draft footage created; completion paused pending review of excess costs | [Runway production](https://app.runwayml.com/video-tools/teams/kacassell/ads) |
-| **The Choice** — story trailer | 60s | **ALL THREE FINAL FORMATS CREATIVELY APPROVED BY AUTHOR**; private, not publicly released | See links below |
+| **The Choice** — story trailer | 60s | **ALL THREE FINAL FORMATS AUTHOR APPROVED AND PUBLICLY SHAREABLE**; social posts not yet published | See links below |
 | **Why I Wrote The Fifth Remnant** — author introduction | 60s | Preview A (piano and strings) approved; motion/final versions not produced | [Watch approved Preview A](https://app.runwayml.com/video-tools/teams/kacassell/ads/assets/dd9b912a-7b08-4fb9-9f28-c5e441588b5d) |
 | Author-introduction alternate music | 60s | Unselected preview B | [Watch alternate](https://app.runwayml.com/video-tools/teams/kacassell/ads/assets/ff70fba9-0b6b-4a1b-bee1-a249ea51c80f) |
 
@@ -32,7 +32,7 @@ This folder catalogs the campaign creative, previews, and production source refe
 
 ## The Choice — final author approvals (December 28, 2026)
 
-The author explicitly reviewed and **approved each of the three completed final videos**. This is creative approval, **not authorization to publish, post, or distribute publicly**.
+The author explicitly reviewed and **approved each of the three completed final videos**, then **authorized public promotional release on December 28, 2026**. Runway public sharing was enabled that day. Social posting is pending account connection. This does not authorize book publication.
 
 | Format | Resolution | Status | Private Runway asset |
 |---|---|---|---|
@@ -46,7 +46,14 @@ Quality caveat preserved for records: the *Four Witnesses* segment at 00:24–00
 
 Runway reported approximately 7,312 credits for the initial completed production in its final summary; account balance can also change from other Runway work, so do not treat this as an audited invoice.
 
-**PUBLICATION HOLD:** Do not publish or release these videos until explicit author approval of launch timing.
+**PROMOTIONAL RELEASE AUTHORIZED:** December 28, 2026. Public Runway links are enabled. Social channels are not yet connected for direct posting via HeyGen. The KDP book release remains on hold.
+
+## Public trailer links — authorized December 28, 2026
+
+- [The Choice — vertical 9:16 and feed 4:5 public Runway viewing link](https://mcp.runwayml.com/s/e83b15b8-37bd-48e0-92a2-246f91ab7af6?via=chatgpt&ref=1_0lYqoxJc)
+- [The Choice — widescreen 16:9 public Runway viewing link](https://mcp.runwayml.com/s/9a18fefa-135f-46da-b1ca-98c62c3f4c8e?via=chatgpt&ref=1_0lYqoxJc)
+
+These are publicly viewable assets, not proofs of uploads to YouTube, Instagram, TikTok, Facebook, LinkedIn, or the Perhaps Today website. Do not mistake enabling public links for posting on a channel.
 
 ## What remains to archive as files
 
@@ -56,7 +63,9 @@ Runway reported approximately 7,312 credits for the initial completed production
 - [ ] Use Git LFS for large MP4s; do not commit signed temporary CDN URLs as permanent archive assets.
 - [ ] Save final approved narration transcripts and platform-specific captions.
 - [x] Record final video creative approval and production-reported cost (December 28, 2026).
-- [ ] Verify final launch/public distribution authorization before marking a video RELEASE-READY.
+- [x] Record author's public promotional release authorization (December 28, 2026).
+- [ ] Connect intended social channels and publish video posts; verify each platform's live public URL.
+- [ ] Add the promotional videos to the Perhaps Today Inc. website once the intended site and page are verified.
 
 ## Editorial protection
 
