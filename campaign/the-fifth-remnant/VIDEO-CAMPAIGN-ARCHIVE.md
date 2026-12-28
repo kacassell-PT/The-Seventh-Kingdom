@@ -64,8 +64,8 @@ The author explicitly authorized the five destination accounts and all publishin
 | YouTube | Perhaps TodayTV | 16:9 | **Published (succeeded)** | [YouTube official trailer](https://www.youtube.com/watch?v=Cgefb_fPmkE) |
 | TikTok | Perhaps Today! @karlcassell6 | 9:16 | **Published (succeeded)** | [TikTok official trailer](https://www.tiktok.com/@karlcassell6/video/7724445172548898079) |
 | LinkedIn | Karl Cassell personal profile | 16:9 | **Published (succeeded)** | [LinkedIn official trailer](https://www.linkedin.com/feed/update/urn:li:ugcPost:7543403837697601536/) |
-| Instagram | Karl Ambullai Cassell | 9:16 Reel shared to feed | Uploading at last check | Await verification |
-| Facebook | Perhaps Today Inc. Page | 4:5 | Uploading at last check | Await verification |
+| Instagram | Karl Ambullai Cassell | 9:16 Reel shared to feed | **Published (succeeded)** | [Instagram official trailer](https://www.instagram.com/reel/DhgTBjZhjx3/) |
+| Facebook | Perhaps Today Inc. Page | 4:5 | **Published (succeeded)** | [Facebook official trailer](https://www.facebook.com/reel/1887396732591696/) |
 
 Public Runway share links remain available. Posted videos use **COMING SOON**; paperback and Kindle editions have **not** been published.
 
@@ -78,7 +78,7 @@ Public Runway share links remain available. Posted videos use **COMING SOON**; p
 - [ ] Save final approved narration transcripts and platform-specific captions.
 - [x] Record final video creative approval and production-reported cost (December 28, 2026).
 - [x] Record author's public promotional release authorization (December 28, 2026).
-- [ ] Connect intended social channels and publish video posts; verify each platform's live public URL.
+- [x] Connect all five intended social channels, publish video posts, and verify every platform's live public URL.
 - [ ] Add the promotional videos to the Perhaps Today Inc. website once the intended site and page are verified.
 
 ## Editorial protection
